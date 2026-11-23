@@ -60,7 +60,7 @@ The person watches `cue/cue-video.mp4`, with color, countdown and sound.
 
 ## 8. Settings
 
-- **Board:** ESP32-S3 DevKitC-1, programmed in Arduino IDE.
+- **Board:** ESP32-D, programmed in Arduino IDE.
 - **ADC:** 12 bits, input range 0–3.3 V.
 - **Sampling:** 2000 Hz. A hardware timer triggers one sample every 500 µs. The real rate is checked from the time column.
 - **Files:** one CSV per recording in `data/raw/`, named `S<session>_R<recording>.csv` (for example `S02_R04.csv`). Two columns: `time_ms` and `emg_adc`. These files are never edited.
