@@ -1,14 +1,6 @@
 # BLUEY
 proyecto de bioinstrumentación aplicada AD2026 | Equipo 5
-
-
-Valentina Herrera Pacheco | 
-
-Blanca Kossethe Moreno Real | 
-
-Angélica Paola Miranda Hernández | 
-
-Montserrat Hernández De La Concha | 
+ 
 ## The team
 
 | Member code | GitHub user | In charge of | AI tool |
