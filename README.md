@@ -2,13 +2,23 @@
 proyecto de bioinstrumentación aplicada AD2026 | Equipo 5
 
 
-Valentina Herrera Pacheco | A01753621@tec.mx
+Valentina Herrera Pacheco | 
 
-Blanca Kossethe Moreno Real | A01254056@tec.mx
+Blanca Kossethe Moreno Real | 
 
-Angélica Paola Miranda Hernández | A01563993@tec.mx
+Angélica Paola Miranda Hernández | 
 
-Montserrat Hernández De La Concha | A01723722@tec.mx
+Montserrat Hernández De La Concha | 
+## The team
+
+| Member code | GitHub user | In charge of | AI tool |
+|---|---|---|---|
+| M01 | @A01753621@tec.mx | data and metadata | [Claude Desktop] |
+| M02 | @A01254056@tec.mx | code, model and versions | [Visual Studio Code with Claude] |
+| M03 | @A01563993@tec.mx | quality report | [Claude in the browser] |
+| M04 | @A01723722@tec.mx | protocol and cue video | [AI tool name] |
+
+Every member has at least one commit. See the commit list of this repository. We measure one person, member [M01] and [M02]. In the data that person has the code P1 and P2.
 
 # Circuito BLUEY – sEMG Dataset
 
