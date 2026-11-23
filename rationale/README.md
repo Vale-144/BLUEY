@@ -1,0 +1,13 @@
+# Rationale
+
+One file per member, written alone and in our own words (about 100 words each).
+Each file names one choice of our group that the member supports or doubts, explains why, and gives one source the member found.
+
+| File | Member | Choice discussed |
+|---|---|---|
+| `M01.md` | M01 | [choice] |
+| `M02.md` | M02 | [choice] |
+| `M03.md` | M03 | [choice] |
+| `M04.md` | M04 | [choice] |
+
+The choices are described in `DECISIONS.md` and the method in `PROTOCOL.md`.
