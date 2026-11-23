@@ -1,6 +1,6 @@
 # Protocol – Circuito BLUEY sEMG
 
-Written so that a person outside the group can repeat the recording. One person, one movement: hand grip against rest, measured on the forearm flexors. Values in `[brackets]` must be filled in before the first recording.
+Written so that a person outside the group can repeat the recording. One person, one movement: hand grip against rest, measured on the forearm flexors. 
 
 ## 1. Sensor and site
 
