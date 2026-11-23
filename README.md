@@ -8,7 +8,7 @@ proyecto de bioinstrumentación aplicada AD2026 | Equipo 5
 | M01 | @A01753621@tec.mx | data and metadata | [Claude Desktop] |
 | M02 | @A01254056@tec.mx | code, model and versions | [Visual Studio Code with Claude] |
 | M03 | @A01563993@tec.mx | quality report | [Claude in the browser] |
-| M04 | @A01723722@tec.mx | protocol and cue video | [AI tool name] |
+| M04 | @A01723722@tec.mx | protocol and cue video | [Claude Desktop] |
 
 Every member has at least one commit. See the commit list of this repository. We measure one person, member [M01] and [M02]. In the data that person has the code P1 and P2.
 
