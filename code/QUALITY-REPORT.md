@@ -9,7 +9,7 @@ One row per recording. All files are kept in `data/` even when rejected.
 **Sampling frequency calculation:** The actual sampling frequency was calculated using the timestamps in `time_ms`, based on the time difference between consecutive samples. The expected sampling frequency was 2000 Hz, corresponding to 120,000 samples over 60 seconds. This check was performed on every raw recording.
 
 | File | Session | Rec. | Samples | Missing | Real fs (Hz) | Saturated samples|Saturation % | Decision | Reason |
-|---|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|---|---|
 | `P01_ses-01_rec-01` | 1 | 1 | 120,000 | 0 | 2000.0 | 140 |0.116%| Accepted | — |
 | `P01_ses-01_rec-02` | 1 | 2 | 120,000 | 0 | 2000.0 | 1153 |0.96%| Accepted | — |
 | `PRUEBA` | 1 | 3 | 120,000 | 0 | 2000.0 | 1141 | 0.95% |Rejected | First try of recording 3 (strong saturation, 1141 samples). Repeated as `P01_ses-01_rec-03_run-2`. |
