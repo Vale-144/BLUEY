@@ -1,5 +1,5 @@
 # BLUEY
-proyecto de bioinstrumentación aplicada AD2026 | Equipo 5
+proyecto de bioinstrumentación aplicada AD2026 | Team 5 
  
 ## The team
 
@@ -20,7 +20,7 @@ Every member has at least one commit. See the commit list of this repository. We
 | **2 Task** | Close the hand around the gripping object and hold the grip. Two classes: movement (1) and rest (0). |
 | **3 Trial and cue timing** | Rest 5 s, movement 5 s. Six trials in one recording (60 s) and 1 minute of rest between recordings. The person follows our cue video. |
 | **4 Sessions** | 4 sessions on 2 days (sessions 1–2 on day 1, sessions 3–4 on day 2). Five recordings per session, each with a different electrode position and new electrodes for the 4th recording. |
-| **5 Cleaning** | An analog band-pass filter (20–400 Hz), a digital notch filter at 60 Hz. We reject a trial if more than 1000 sample hits the limit of the converter (0 or 4095), if samples are missing, if an electrode comes loose, or if the person moves at the wrong time. **5 of 120 rejected.** |
+| **5 Cleaning** | An analog band-pass filter (20–400 Hz), a digital notch filter at 60 Hz. We reject a trial if more than 1000 sample hits the limit of the converter (0 or 4095), if samples are missing, if an electrode comes loose, or if the person moves at the wrong time. **5 of 120 rejected.** data/notch/ is made from data/raw/: offset removed, then the 60 Hz notch and its harmonics (8th order, Q = 30). The model uses data/notch/|
 | **6 Fair split** | Sessions 1 to 3 train the model (90 trials). Session 4 tests it (30 trials). No session is in both. |
 
 The stored signal is the raw ADC value (`time_ms`, `emg_adc`) and is not smoothed. The RMS the BLUEY system uses for the reward is not part of the dataset. Each trial has the same amount of movement and rest: 5 s of each.
