@@ -1,3 +1,3 @@
   # Code
 
-  - `recording_emg.ino`
+  - `record_emg.ino`
