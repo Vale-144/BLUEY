@@ -8,6 +8,6 @@ Each file names one choice of our group that the member supports or doubts, expl
 | `M01.md` | M01 | [choice] |
 | `M02.md` | M02 | [choice] |
 | `M03.md` | M03 | [choice] |
-| `M04.md` | M04 | [choice] |
+| `M04.md` | M04 | Electrode movements, 3cm shift |
 
 The choices are described in `DECISIONS.md` and the method in `PROTOCOL.md`.
