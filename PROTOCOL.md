@@ -8,7 +8,7 @@ Written so that a person outside the group can repeat the recording. One person,
 - **Reference electrode:** on `the elbow bone`.
 - **Skin:** cleaned with alcohol and left to dry before placing the electrodes.
 - **Sensor:** our own circuit, Circuito BLUEY. AD620 instrumentation amplifier (gain ≈ 10), analog band-pass filter and post-amplification (gain ≈ 82). Total analog gain ≈ 820.
-- **Photo:** one photo of the electrodes per session, in `photos/`, with no faces.
+- **Photo:** one photo of the electrodes per session, in `figures/`, with no faces.
 
 ## 2. Posture
 
