@@ -6,7 +6,7 @@ Each file names one choice of our group that the member supports or doubts, expl
 | File | Member | Choice discussed |
 |---|---|---|
 | `M01.md` | M01 | [choice] |
-| `M02.md` | M02 | [choice] |
+| `M02.md` | M02 | ThinkSpeak to store the EMG Classification |
 | `M03.md` | M03 | [choice] |
 | `M04.md` | M04 | Electrode movements, 3cm shift |
 
