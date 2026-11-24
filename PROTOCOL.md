@@ -99,9 +99,9 @@ The participant agreed to the recording, for educational and research purposes. 
 
 Each member adds their own line from their own GitHub account.
 
-- `M01`, `2026-11-20`, I read the method and I agree.
+- `P01`, `2026-11-20`, I read the method and I agree.
 - `P02`, `2026-11-20`, I read the method and I agree.
-- `P04`, `2026-11-20`, I read the method and I agree.
+- `M04`, `2026-11-20`, I read the method and I agree.
 
 
 ## References
