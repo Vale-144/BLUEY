@@ -38,7 +38,7 @@ The person watches `cue/cue-video.mp4`, with color, countdown and sound.
 - The video covers one full session: 5 recordings of 60 s with a 1-minute pause between them.
 - The same video is used in every session.
 - The recording starts with the first tone (t = 0).
-- The exact start and end of every rest and movement period are in `cue/cue-timing.csv`.
+
 
 ## 7. Session
 
