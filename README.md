@@ -5,10 +5,10 @@ Applied Bioinstrumentation Project AD2026 | Team 5
 
 | Member code | GitHub user | In charge of | AI tool |
 |---|---|---|---|
-| M01 | @A01753621@tec.mx | data and metadata | [Claude Desktop] |
-| M02 | @A01254056@tec.mx | code, model and versions | [Visual Studio Code with Claude] |
-| M03 | @A01563993@tec.mx | quality report | [Claude in the browser] |
-| M04 | @A01723722@tec.mx | protocol and cue video | [Claude Desktop] |
+| M01 | @Vale-144 | data and metadata | [Claude Desktop] |
+| M02 | @BlancaMoreno0a | code, model and versions | [Visual Studio Code with Claude] |
+| M03 | @a01563993-afk | quality report | [Claude in the browser] |
+| M04 | @MH-A01723722 | protocol and cue video | [Claude Desktop] |
 
 Every member has at least one commit. See the commit list of this repository. We measure two people, members [M01] and [M02]. In the data, each person has the codes P01 and P02.
 
