@@ -1,7 +1,11 @@
+**Individual report | a01563993**
+
 **Objective**
+
 The objective of this activity is to develop a model that can recognize a hand grip versus rest from the muscle signals of one person, and that is correct more than 75 % of the time on sessions it has never seen. A second objective is to make the model run and to store every measurement with its metadata in a cloud service, in the same way a doctor keeps the record of a patient.
 
 **Introduction**
+
 Surface electromyography (sEMG) measures the electrical activity produced by muscles using electrodes placed on the skin. This signal is useful in rehabilitation, because it shows when a person intends to move. However, the signal is small, noisy and sensitive to changes such as electrode position, skin contact and the day of the measurement. For this reason, a model that works on the data it learned from is not enough: it must also work in new sessions with new electrodes. This project follows that idea by building a complete system, from the sensor to the stored result, and by testing it under realistic conditions.
 
 **Methodology**
